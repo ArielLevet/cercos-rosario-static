@@ -100,7 +100,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav-toggle[aria-expanded="true"] i::after { transform: translateY(-7px) rotate(-45deg); }
 
 @media (max-width: 30rem) {
-  .brand small { display: none; }
+  .brand { gap: .75rem; min-width: 0; }
+  .brand img { height: 3.3rem; }
+  .brand strong { font-size: 1.3rem; }
+  .brand small { font-size: .83rem; line-height: 1.25; margin-top: .2rem; padding-left: .5rem; }
+  .brand small span { display: block; }
+  .brand small .sep { display: none; }
 }
 
 @media (max-width: 52rem) {
