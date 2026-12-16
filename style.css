@@ -208,12 +208,12 @@ ul { margin: 0; padding: 0; list-style: none; }
 .form label { display: grid; gap: .35rem; font-weight: 600; }
 .form small { font-weight: 400; color: var(--muted); }
 .form input, .form textarea {
-  font: inherit; padding: .75rem .9rem; border: 1px solid #c3ccd6; border-radius: 4px; background: #fff; color: var(--ink); width: 100%;
+  font: inherit; padding: .75rem .9rem; border: 1px solid #a9b9a5; border-radius: 4px; background: #f1f5ef; color: var(--ink); width: 100%;
 }
 .form input:focus, .form textarea:focus { outline: 3px solid rgba(33, 133, 54, .35); border-color: var(--green-500); }
 .form button { justify-self: start; }
 
-.contact-info { background: var(--bg-alt); border-radius: var(--radius); padding: 1.5rem; }
+.contact-info { background: var(--bg-alt); border-radius: var(--radius); padding: 1.5rem; border: 1px solid #a9b9a5; }
 .contact-info h2 { font-size: 1.25rem; color: var(--green-900); }
 .contact-info li { display: grid; padding: .7rem 0; border-top: 1px solid var(--line); }
 .contact-info li:first-child { border-top: 0; }
